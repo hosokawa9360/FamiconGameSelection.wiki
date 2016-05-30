@@ -1,1 +1,9 @@
-Welcome to the FamiconGameSelection wiki!
+# ファミコンゲーム100選wiki
+## 目次
+**ジャンル別作品詳細**
+* アクション
+* シューティング
+* パズル
+* スポーツ
+* RPG
+<br><br>_ジャンル別価格一覧_
