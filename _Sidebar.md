@@ -10,6 +10,6 @@
 <br><br>
 * アクション
 * シューティング
-* RPG
 * パズル
 * [スポーツ](https://github.com/2016-game-developers-morijyobi/FamiconGameSelection/wiki/FLASH%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E4%B8%80%E8%A6%A7)
+* RPG
