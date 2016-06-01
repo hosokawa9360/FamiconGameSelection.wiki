@@ -15,3 +15,5 @@
 スクリーンショット
 
 ![](http://i.gzn.jp/img/2008/07/31/ant_city/ant00_m.jpg)
+
+[[一覧に戻る|FLASH・アクション一覧]]
