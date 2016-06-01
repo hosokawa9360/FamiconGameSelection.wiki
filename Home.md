@@ -21,7 +21,7 @@
 * [[シミュレーション|FLASH・シミュレーション一覧]]
 <br><br>**ファミコンジャンル別価格一覧**
 * [[アクション|ファミコン・アクション・価格一覧]]
-* [シューティング](https://github.com/2016-game-developers-morijyobi/FamiconGameSelection/wiki/%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3%E3%83%BB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%83%BB%E4%BE%A1%E6%A0%BC%E4%B8%80%E8%A6%A7)
-* [パズル](https://github.com/2016-game-developers-morijyobi/FamiconGameSelection/wiki/%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3%E3%83%BB%E3%83%91%E3%82%BA%E3%83%AB%E3%83%BB%E4%BE%A1%E6%A0%BC%E4%B8%80%E8%A6%A7)
+* [[シューティング|ファミコン・シューティング・価格一覧]]
+* [[パズル|ファミコン・パズル・価格一覧]]
 * [[スポーツ|ファミコン・スポーツ・価格一覧]]
-* [RPG](https://github.com/2016-game-developers-morijyobi/FamiconGameSelection/wiki/%E3%83%95%E3%82%A1%E3%83%9F%E3%82%B3%E3%83%B3%E3%83%BBRPG%E3%83%BB%E4%BE%A1%E6%A0%BC%E4%B8%80%E8%A6%A7)
+* [[RPG|ファミコン・RPG・価格一覧]]
