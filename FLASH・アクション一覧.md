@@ -5,7 +5,7 @@
 * [[ホッピング天子|作品紹介・ほっぴんぐ天子]]
 * [[METELEALORDENATA|作品紹介:METELE AL ORDENATA]]
 * [[AntCity|作品紹介:Ant City]]
-* [Sieger2|作品紹介・Sieger2]
+* [[Sieger2|作品紹介・Sieger2]]
 * [[Purbalds|作品紹介・Purbalds]]
 * [shadowsync]
 
