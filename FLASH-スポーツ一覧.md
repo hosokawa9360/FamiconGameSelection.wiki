@@ -1,4 +1,4 @@
 ## FLASHのスポーツ系ゲームの一覧です。
 
 <br>
-[ホームへ](https://github.com/2016-game-developers-morijyobi/FamiconGameSelection/wiki)
+[[ホームへ|Home]]
