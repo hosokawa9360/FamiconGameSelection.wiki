@@ -7,7 +7,7 @@
 * [[AntCity|作品紹介:Ant City]]
 * [[Sieger2|作品紹介・Sieger2]]
 * [[Purbalds|作品紹介・Purbalds]]
-* [shadowsync]
+* [[shadowsync|作品紹介・shadowsync]]
 
 <br>
 [[ホームへ|Home]]
