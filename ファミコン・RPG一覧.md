@@ -3,6 +3,6 @@
 * [イース]
 * [半熟英雄]
 * [ファイナルファンタジー]
-
 <br>
-[ホームへ](https://github.com/2016-game-developers-morijyobi/FamiconGameSelection/wiki)
+
+[[ホームへ|Home]]
