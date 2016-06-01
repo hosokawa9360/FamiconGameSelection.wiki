@@ -6,7 +6,7 @@
 * [METELEALORDENATA]
 * [AntCity]
 * [Sieger2]
-* [purbalds]
+* [[Purbalds|作品紹介・Purbalds]]
 * [shadowsync]
 
 <br>
