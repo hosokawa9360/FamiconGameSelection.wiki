@@ -1,8 +1,7 @@
 # Footy Flick
-**ジャンル：ジャンプアクション、フラッシュゲーム**
-<br>**開発：同人サークル「ミツメ書房」**
-<br>**ホームページ：**http://3-me.net/
-<br>**ゲームページ：**http://3-me.net/flashdir/hopten/
+**ジャンル：スポーツ、フラッシュゲーム**
+<br>**開発：不明**
+<br>**ゲームページ：**http://flashgamesp.blog137.fc2.com/blog-entry-3373.html
 <br><br>
 
 ## 作品紹介
