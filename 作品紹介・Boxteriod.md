@@ -15,4 +15,4 @@
 ![Boxteriod](http://livedoor.blogimg.jp/lkrejg/imgs/e/7/e7ca459c.jpg)
 <br><br>
 
-[[一覧に戻る|FLASH・アクション一覧]]
+[[一覧に戻る|FLASH・シューティング一覧]]
