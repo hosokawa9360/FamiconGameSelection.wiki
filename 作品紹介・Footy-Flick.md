@@ -16,6 +16,7 @@
 スクリーンショット
 <br>
 ![Footy-Flick](http://www.games2rule.com/images/uploads/images/1757295864Footy-Flick.jpg)
+![footy](http://www.hierspielen.com/img/games/screen/19703.jpg)
 
 <br><br>
 
