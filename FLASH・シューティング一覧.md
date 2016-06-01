@@ -1,5 +1,5 @@
 ## フラッシュのシューティング系ゲームの一覧です。
-* [Boxteriod]
+* [[Boxteriod|作品紹介・Boxteriod]]
 
 <br>
-[ホームへ](https://github.com/2016-game-developers-morijyobi/FamiconGameSelection/wiki)
+[[ホームへ|Home]]
