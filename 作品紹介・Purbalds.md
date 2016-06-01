@@ -20,4 +20,4 @@
 ![Purbalds](http://cache.hackedonlinegames.com/uploads/games/pictures/135/pZGGNSN6AO32J.jpg)
 <br><br>
 
-[[一覧に戻る|フラッシュ・アクション一覧]]
+[[一覧に戻る|FLASH・アクション一覧]]
