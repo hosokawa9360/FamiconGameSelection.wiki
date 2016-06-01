@@ -25,4 +25,4 @@
 ![toch-the-bubble](http://marcianosmx.com/wp-content/uploads/2010/09/toch-the-bubble.jpg)
 <br><br>
 
-[[一覧に戻る|フラッシュ・アクション一覧]]
+[[一覧に戻る|FLASH・アクション一覧]]
