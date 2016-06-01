@@ -12,3 +12,5 @@
 スクリーンショット
 
 ![](http://img.game-tm.com/wp-content/uploads/2011/09/metele-al-ordenata-130x100.jpg)
+
+[[一覧に戻る|FLASH・アクション一覧]]
