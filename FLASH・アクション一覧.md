@@ -3,7 +3,7 @@
 * [[やまめすいんぐ|作品紹介・やまめすいんぐ]]
 * [ポケモンかくれんぼ]
 * [[ホッピング天子|作品紹介・ほっぴんぐ天子]]
-* [[METELEALORDENATA|METELE AL ORDENATA]]
+* [[METELEALORDENATA|作品紹介:METELE AL ORDENATA]]
 * [AntCity]
 * [Sieger2]
 * [[Purbalds|作品紹介・Purbalds]]
