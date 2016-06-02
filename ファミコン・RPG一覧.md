@@ -5,7 +5,7 @@
 * [[半熟英雄|作品紹介・半熟英雄]]
 * [ファイナルファンタジー]
 * [[女神転生|作品紹介・女神転生]]
-* [MOTHER]
+* [MOTHER](https://github.com/2016-game-developers-morijyobi/FamiconGameSelection/issues/21)
 <br>
 
 [[ホームへ|Home]]
