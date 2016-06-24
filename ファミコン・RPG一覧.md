@@ -1,5 +1,5 @@
 ## ファミコンのRPG系ゲームの一覧です。
-* [[Ys|作品紹介・Ys]]
+* [[Ys|作品紹介・Ys]]no.42動作確認
 * [川のぬし釣り](https://github.com/2016-game-developers-morijyobi/FamiconGameSelection/issues/39)
 * [キングスナイト](https://github.com/2016-game-developers-morijyobi/FamiconGameSelection/issues/26)
 * [[ドラゴンクエスト|作品紹介・ドラゴンクエスト]]
